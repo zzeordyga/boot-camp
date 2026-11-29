@@ -1,0 +1,1 @@
+export { default } from "../../../views/2602182581/page";

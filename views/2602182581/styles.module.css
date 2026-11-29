@@ -1,0 +1,405 @@
+
+.app {
+    min-height: 100vh;
+    background: #0f172a;
+    color: #f8fafc;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+
+.app * {
+    box-sizing: border-box;
+}
+
+.main {
+    flex: 1;
+}
+
+.container,
+.navContainer {
+    width: min(1200px, 92%);
+    margin: 0 auto;
+}
+
+.navbar {
+    background: #111827;
+    border-bottom: 1px solid #334155;
+}
+
+.navContainer {
+    min-height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    color: #f8fafc;
+    font-size: 23px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #f87171;
+}
+
+.navLinks {
+    display: flex;
+    gap: 24px;
+}
+
+.navLinks a {
+    color: #94a3b8;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.navLinks a:hover,
+.navLinks .active {
+    color: #f87171;
+}
+
+.hero {
+    margin: 40px 0;
+    padding: 65px 40px;
+    border: 1px solid #334155;
+    border-radius: 24px;
+    background: linear-gradient(
+        135deg,
+        #1e293b,
+        #451a28
+    );
+}
+
+.eyebrow {
+    color: #f87171;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 5vw, 52px);
+    line-height: 1.15;
+    margin: 18px 0;
+    font-weight: 800;
+}
+
+.hero p {
+    color: #cbd5e1;
+    max-width: 600px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.primaryButton,
+.detailButton {
+    display: inline-block;
+    background: #dc2626;
+    color: white;
+    padding: 13px 22px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.primaryButton:hover,
+.detailButton:hover {
+    background: #b91c1c;
+}
+
+.collection {
+    padding-bottom: 60px;
+}
+
+.sectionHeader {
+    margin-bottom: 24px;
+}
+
+.sectionHeader h2 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.sectionHeader p,
+.resultCount {
+    color: #94a3b8;
+}
+
+.filters {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.searchInput,
+.sortSelect,
+.clearButton {
+    padding: 13px 16px;
+    background: #1e293b;
+    color: #f8fafc;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.searchInput {
+    flex: 1;
+    min-width: 200px;
+}
+
+.searchInput:focus,
+.sortSelect:focus {
+    outline: 2px solid #f87171;
+}
+
+.clearButton {
+    cursor: pointer;
+}
+
+.clearButton:hover {
+    border-color: #f87171;
+}
+
+.resultCount {
+    font-size: 14px;
+    margin: 20px 0;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 16px;
+    padding: 20px;
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    border-color: #f87171;
+}
+
+.pokemonId {
+    color: #94a3b8;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.imageContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 180px;
+}
+
+.pokemonImage {
+    width: 100%;
+    max-width: 180px;
+    height: 180px;
+    object-fit: contain;
+}
+
+.pokemonName {
+    text-transform: capitalize;
+    font-size: 22px;
+    font-weight: 700;
+    margin: 12px 0 20px;
+}
+
+.detailButton {
+    display: block;
+    text-align: center;
+    font-size: 14px;
+}
+
+.message {
+    text-align: center;
+    padding: 50px 20px;
+    color: #94a3b8;
+}
+
+.backLink {
+    display: inline-block;
+    color: #f87171;
+    text-decoration: none;
+    margin: 35px 0 25px;
+}
+
+.detailGrid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 35px;
+    margin-bottom: 60px;
+}
+
+.detailImage,
+.detailContent {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 20px;
+    padding: 30px;
+}
+
+.detailImage {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.detailImage img {
+    width: 100%;
+    max-width: 420px;
+    object-fit: contain;
+}
+
+.detailContent h1 {
+    font-size: 38px;
+    font-weight: 800;
+    text-transform: capitalize;
+    margin: 15px 0;
+}
+
+.detailContent h2 {
+    font-size: 22px;
+    font-weight: 700;
+    margin: 25px 0 15px;
+}
+
+.types {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.typeBadge {
+    background: #334155;
+    color: #f8fafc;
+    border-radius: 20px;
+    padding: 8px 16px;
+    text-transform: capitalize;
+    font-size: 13px;
+}
+
+.attributes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.attributes div {
+    background: #0f172a;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.attributes span {
+    display: block;
+    font-size: 12px;
+    color: #94a3b8;
+    margin-bottom: 8px;
+}
+
+.attributes strong {
+    font-size: 18px;
+}
+
+.statRow {
+    margin-bottom: 15px;
+}
+
+.statLabel {
+    display: flex;
+    justify-content: space-between;
+    text-transform: capitalize;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.statTrack {
+    height: 8px;
+    background: #0f172a;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.statFill {
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        #dc2626,
+        #fb923c
+    );
+    border-radius: 10px;
+}
+
+.footer {
+    background: #111827;
+    border-top: 1px solid #334155;
+    text-align: center;
+    padding: 30px 20px;
+    color: #94a3b8;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.footer a {
+    color: #f87171;
+    text-decoration: none;
+}
+
+@media (max-width: 1024px) {
+    .grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .detailGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 40px 25px;
+    }
+}
+
+@media (max-width: 480px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .navContainer {
+        flex-direction: column;
+        padding: 20px 0;
+    }
+
+    .filters {
+        flex-direction: column;
+    }
+
+    .attributes {
+        grid-template-columns: 1fr;
+    }
+
+    .detailContent {
+        padding: 20px;
+    }
+}

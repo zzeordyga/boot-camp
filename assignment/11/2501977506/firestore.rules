@@ -1,0 +1,10 @@
+// Development rules only: anyone can read/write the "tasks" collection.
+// Tighten these (e.g. with Firebase Auth) before using real data.
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /tasks/{taskId} {
+      allow read, write: if true;
+    }
+  }
+}

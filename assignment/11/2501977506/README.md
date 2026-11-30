@@ -1,4 +1,4 @@
-# Taskboard: Task Management App (Next.js + Firebase)
+# TaskList: Task Management Website (Next.js + Firebase)
 
 Take-home case 11. Create, update, complete and delete tasks with real-time sync through Firestore.
 

@@ -507,5 +507,13 @@
     "additionalData": {
         "favoriteLanguage": "Ruby"
     }
+  },
+   {
+    "name": "Vania Nathania Azrai",
+    "nim": "2602203882",
+    "studyProgram": "Computer Science",
+    "additionalData": {
+        "favoriteFood": "Noodle"
+    }
   }
 ]
